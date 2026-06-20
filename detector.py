@@ -5,7 +5,7 @@ from ultralytics import YOLO
 class YOLODetector:
     """Wrapper class for the YOLOv8 Object Detector running on CPU."""
 
-    def __init__(self, model_name="yolov8m.pt", conf_threshold=0.5, imgsz=640):
+    def __init__(self, model_name="yolov8n.pt", conf_threshold=0.5, imgsz=640):
         """Initialize the YOLO model and parameters.
 
         Args:

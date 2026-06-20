@@ -25,8 +25,8 @@ def parse_arguments():
     parser.add_argument(
         "--model",
         type=str,
-        default="yolov8m.pt",
-        help="YOLOv8 weights file (default: yolov8m.pt, alternatives: yolov8s.pt, yolov8n.pt)",
+        default="yolov8n.pt",
+        help="YOLOv8 weights file (default: yolov8n.pt, alternatives: yolov8s.pt, yolov8m.pt)",
     )
     parser.add_argument(
         "--conf",
@@ -189,7 +189,7 @@ def main():
         )
 
         # Display the frame in a window
-        frame = cv2.resize(frame, (1280, 720))
+        # frame = cv2.resize(frame, (1280, 720))
         cv2.imshow("Output", frame)
 
         # Listen for key press: wait 1ms, mask with 0xFF for cross-platform safety

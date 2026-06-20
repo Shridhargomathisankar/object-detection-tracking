@@ -11,6 +11,8 @@ class ThreadedVideoCapture:
 
     def __init__(self, source):
         self.cap = cv2.VideoCapture(source)
+        self.cap.set(3, 640)
+        self.cap.set(4, 480)
         self.ret, self.frame = self.cap.read()
         self.running = True
         self.lock = threading.Lock()
